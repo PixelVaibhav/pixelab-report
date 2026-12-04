@@ -102,4 +102,4 @@ static/          web interface
 ## Disclaimer
 Pixelab Report is a learning project, not medical advice. It does not diagnose or recommend treatment. Please talk to a qualified doctor about your results.
 
-*Built with help from AI coding tools. [Add one sentence on what you wrote, changed or debugged yourself.]*
+*Built with help from AI coding tools.
